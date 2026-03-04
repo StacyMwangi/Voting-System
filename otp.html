@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OTP Verification - Piga Kura</title>
+  <link rel="stylesheet" href="modern.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="login-container">
+        <div class="login-card">
+          <div class="login-header">
+            <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+              <img src="images/PK Logo.jpeg" alt="PK Logo">
+              <span>Piga Kura</span>
+            </div>
+            <h1>Verify OTP</h1>
+            <p>Enter the 6-digit code sent to your email</p>
+          </div>
+          
+          <form class="login-form" id="otpForm">
+            <div class="otp-inputs">
+              <input type="text" class="otp-input" maxlength="1" required>
+              <input type="text" class="otp-input" maxlength="1" required>
+              <input type="text" class="otp-input" maxlength="1" required>
+              <input type="text" class="otp-input" maxlength="1" required>
+              <input type="text" class="otp-input" maxlength="1" required>
+              <input type="text" class="otp-input" maxlength="1" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Verify OTP</button>
+            <button type="button" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;" onclick="resendOTP()">Resend Code</button>
+          </form>
+          
+          <div class="login-footer">
+            <p><a href="login.html" style="color: var(--text); text-decoration: none;">← Back to Login</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="auth.js"></script>
+</body>
+</html>

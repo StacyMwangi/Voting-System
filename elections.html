@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elections - Piga Kura</title>
+  <link rel="stylesheet" href="modern.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/PK Logo.jpeg" alt="PK Logo">
+        Piga Kura
+      </div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="elections.html">Elections</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
+        <a href="#" onclick="auth.logout(); window.location.href='index.html'" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="animated-banner">
+    <div class="banner-text">Local Votes, Global Change</div>
+  </div>
+
+  
+  <section class="section">
+    <div class="container">
+      <form id="votingForm">
+        <div class="voting-ballot">
+          <h2> President</h2>
+          <div class="candidates-list">
+            <label class="candidate-option">
+              <input type="radio" name="president" value="0" required>
+              <img src="images/PK Betty.jpeg" alt="Beatrice Ketuyon" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Beatrice Ketuyon</h4>
+                <p>Experienced leader focused on organizational empowerment</p>
+              </div>
+            </label>
+            <label class="candidate-option">
+              <input type="radio" name="president" value="1" required>
+              <img src="images/PK Ndols.jpeg" alt="Stanley Ndolo" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Stanley Ndolo</h4>
+                <p>Dedicated to transparency and fair governance</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="voting-ballot">
+          <h2> Vice President</h2>
+          <div class="candidates-list">
+            <label class="candidate-option">
+              <input type="radio" name="vice_president" value="0" required>
+              <img src="images/PK James.jpeg" alt="James Njenga" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>James Njenga</h4>
+                <p>Advocate for innovation and progress</p>
+              </div>
+            </label>
+            <label class="candidate-option">
+              <input type="radio" name="vice_president" value="1" required>
+              <img src="images/PK George.jpeg" alt="George Mwaniki" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>George Mwaniki</h4>
+                <p>Passionate about resource management</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="voting-ballot">
+          <h2>Treasurer</h2>
+          <div class="candidates-list">
+            <label class="candidate-option">
+              <input type="radio" name="treasurer" value="0" required>
+              <img src="images/PK Nathaniel.jpeg" alt="Nathaniel Maina" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Nathaniel Maina</h4>
+                <p>Committed to financial accountability</p>
+              </div>
+            </label>
+            <label class="candidate-option">
+              <input type="radio" name="treasurer" value="1" required>
+              <img src="images/PK Joyce.jpeg" alt="Joyce Kamau" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Joyce Kamau</h4>
+                <p>Strong background in finance and budgeting</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="voting-ballot">
+          <h2> Secretary</h2>
+          <div class="candidates-list">
+            <label class="candidate-option">
+              <input type="radio" name="secretary" value="0" required>
+              <img src="images/PK Collins.jpeg" alt="Collins Mogusu" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Collins Mogusu</h4>
+                <p>Organized and detail-oriented communicator</p>
+              </div>
+            </label>
+            <label class="candidate-option">
+              <input type="radio" name="secretary" value="1" required>
+              <img src="images/PK Kelvin.jpeg" alt="Kelvin Mwendwa" class="candidate-avatar">
+              <div class="candidate-info">
+                <h4>Kelvin Mwendwa</h4>
+                <p>Focused on efficiency and teamwork</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="submit-section">
+          <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+            <input type="checkbox" required> I confirm all my votes are final and accurate
+          </label>
+          <button type="submit" class="btn btn-primary">Submit All Votes</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Piga Kura - Modern Voting Platform</p>
+    </div>
+  </footer>
+
+  <script src="modern.js"></script>
+  <script src="scroll-voting.js"></script>
+  <script src="auth.js"></script>
+  <script>
+    if (!requireAuth()) {
+      document.body.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

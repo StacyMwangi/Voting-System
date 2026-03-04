@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Piga Kura</title>
+  <link rel="stylesheet" href="modern.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/PK Logo.jpeg" alt="PK Logo">
+        Piga Kura
+      </div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="elections.html">Elections</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
+        <a href="#" onclick="auth.logout(); window.location.href='index.html'" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>About Piga Kura</h1>
+      <p>The future of democratic participation is here</p>
+    </div>
+  </section>
+
+  <section class="section">
+        <div class="card">
+          <h3> Our Mission</h3>
+          <p>To empower organizations with secure, transparent and accessible digital voting solutions that strengthen democratic participation.</p>
+        </div>
+        <div class="card">
+          <h3> Our Vision</h3>
+          <p>A world where every voice matters and technology enables fair and inclusive decision-making processes.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom: 3rem;">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Meet Our Team</h2>
+        <div class="grid grid-3">
+          <div class="team-member">
+            <img src="images/PK Fred.jpeg" alt="Fred Munanu" class="team-avatar">
+            <h4>Fred Munanu</h4>
+            <p>System Architect</p>
+            <small>Specializes in secure system architecture and platform integrity</small>
+          </div>
+          <div class="team-member">
+            <img src="images/PK Stacy.jpeg" alt="Stacy Mwangi" class="team-avatar">
+            <h4>Stacy Mwangi</h4>
+            <p>UX Designer</p>
+            <small>Focuses on user experience and accessibility design</small>
+          </div>
+          <div class="team-member">
+            <img src="images/PK Prudy.jpeg" alt="Prudence Chunguli" class="team-avatar">
+            <h4>Prudence Chunguli</h4>
+            <p>Innovation Lead</p>
+            <small>Leads technology adoption and future-ready solutions</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h3><i class="bx bx-check-shield bx-remove-padding" style="color:#030000;"></i> Security First</h3>
+          <p>Advanced encryption, secure authentication and privacy protection ensure your votes remain confidential and tamper-proof.</p>
+        </div>
+        <div class="card">
+          <h3><i class="bx bx-bar-chart bx-remove-padding" style="color:#030000;" ></i> Transparent Results</h3>
+          <p>Real-time counting, automated verification and public audit trails guarantee election integrity and transparency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Piga Kura - Modern Voting Platform</p>
+    </div>
+  </footer>
+
+  <script src="modern.js"></script>
+  <script src="auth.js"></script>
+  <script>
+    if (!requireAuth()) {
+      document.body.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

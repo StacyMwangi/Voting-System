@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piga Kura - Modern Voting Platform</title>
+  <link rel="stylesheet" href="modern.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/PK Logo.jpeg" alt="PK Logo">
+        Piga Kura
+      </div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="elections.html">Elections</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
+        <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" id="authButton">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Modern Digital Voting</h1>
+      <p>Secure, transparent and accessible elections for the digital age</p>
+      <div class="cta-buttons">
+        <a href="elections.html" class="btn btn-primary"><i class="bx bx-poll bx-remove-padding" style="color:#030000;"> </i>  Start Voting</a>
+        <a href="about.html" class="btn btn-secondary"><i class="bx bx-globe-alt-3 bx-remove-padding" style="color:#030000;"></i> Learn More</a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="card">
+          <h3> Organization Ready</h3>
+          <p>Built for institutions,companies and groups of all sizes</p>
+        </div>
+        <div class="card">
+          <h3> Secure & Private</h3>
+          <p>Advanced encryption and privacy protection</p>
+        </div>
+        <div class="card">
+          <h3> Real-time Results</h3>
+          <p>Instant vote counting and transparent results</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy;2026 Piga Kura - Modern Voting Platform</p>
+    </div>
+  </footer>
+
+  <script src="modern.js"></script>
+  <script src="auth.js"></script>
+  <script>
+    // Update navigation based on login status
+    document.addEventListener('DOMContentLoaded', function() {
+      const authButton = document.getElementById('authButton');
+      const currentUser = JSON.parse(localStorage.getItem('pigaKuraCurrentUser'));
+      
+      if (currentUser) {
+        authButton.textContent = 'Logout';
+        authButton.href = '#';
+        authButton.onclick = function(e) {
+          e.preventDefault();
+          auth.logout();
+          window.location.reload();
+        };
+      }
+    });
+  </script>
+</body>
+</html>

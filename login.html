@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Piga Kura</title>
+  <link rel="stylesheet" href="modern.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="login-container">
+        <div class="login-card">
+          <div class="login-header">
+            <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+              <img src="images/PK Logo.jpeg" alt="PK Logo">
+              <span>Piga Kura</span>
+            </div>
+            <h1>Welcome Back</h1>
+            <p>Sign in to access your voting dashboard</p>
+          </div>
+          
+          <form class="login-form" id="loginForm">
+            <div class="form-group">
+              <input type="email" class="form-input" placeholder="Email Address" required>
+            </div>
+            <div class="form-group">
+              <input type="password" class="form-input" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+          </form>
+          
+          <div class="login-footer">
+            <p>Don't have an account? <a href="register.html" style="color: var(--primary); text-decoration: none;">Sign up</a></p>
+            <p><a href="index.html" style="color: var(--text); text-decoration: none;">← Back to Home</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="auth.js"></script>
+</body>
+</html>
